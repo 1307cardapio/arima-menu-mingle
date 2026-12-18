@@ -23,7 +23,13 @@ export function DemoTag({ className }: { className?: string }) {
   );
 }
 
-function PhoneFrame({ children, className }: { children: ReactNode; className?: string }) {
+function PhoneFrame({
+  children,
+  className,
+}: {
+  children: ReactNode;
+  className?: string | undefined;
+}) {
   return (
     <div
       aria-hidden="true"
