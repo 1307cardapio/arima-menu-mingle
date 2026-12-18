@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+
+- Company data (name, WhatsApp, Instagram) lives only in `src/config/site.ts`; components import it instead of repeating values. Why: the owner changes links in one place.
+- The site is a single page (`src/routes/index.tsx`) with in-page anchors; page parts live in `src/components/site/`. Why: it is a one-page presentation site.
